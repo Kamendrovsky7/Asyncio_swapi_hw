@@ -3,7 +3,6 @@ from sqlalchemy.ext.asyncio import create_async_engine
 from sqlalchemy.orm import declarative_base, mapped_column
 from sqlalchemy import String, Integer
 
-# строка подключения, юзер и пароль надо поменять под себя
 DB_URL = "postgresql+asyncpg://celt:celt@localhost:5432/star_wars_people"
 
 Base = declarative_base()
